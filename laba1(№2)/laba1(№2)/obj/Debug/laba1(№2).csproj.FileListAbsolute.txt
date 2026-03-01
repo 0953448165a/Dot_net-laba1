@@ -1,0 +1,7 @@
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\bin\Debug\laba1(№2).exe.config
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\bin\Debug\laba1(№2).exe
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\bin\Debug\laba1(№2).pdb
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\obj\Debug\laba1(№2).csproj.AssemblyReference.cache
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\obj\Debug\laba1(№2).csproj.CoreCompileInputs.cache
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\obj\Debug\laba1(№2).exe
+C:\сумду\.net\laba1\laba1(№2)\laba1(№2)\obj\Debug\laba1(№2).pdb
